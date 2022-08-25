@@ -249,7 +249,7 @@ filegroup {
 // Bluetooth APK
 android_app {
     name: "Bluetooth",
-    certificate: ":com.android.bluetooth.certificate",
+    certificate: "bluetooth",
     static_libs: ["BluetoothLib"],
     additional_manifests: [":Bluetooth-budget-manifest"],
     defaults: [
@@ -316,9 +316,4 @@ java_stats_log_library {
     libs: ["framework-statsd.stubs.module_lib"],
     min_sdk_version: "36",
     apex_available: ["com.android.bt"],
-}
-
-android_app_certificate {
-    name: "com.android.bluetooth.certificate",
-    certificate: "certs/com.android.bluetooth",
 }
